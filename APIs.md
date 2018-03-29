@@ -185,6 +185,7 @@
 ### 响应参数
 
 返回结果为对象数组，对象字段为：
+
 | 参数 | 类型 | 必须 | 最大长度 | 描述 | 示例 |
 | - | :-: | :-: | :-: | :- | :- |
 | trade_no | string | 是 | 64 | 订单号，64个字符以内、可包含字母、数字、下划线；需保证在应用端不重复 | 201803131832211000 |
@@ -197,23 +198,3 @@
 | txhash | string | 否 | - | 链上交易记录 | 0x1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef |
 | gas | string | 否 | float | 交易费用 | 0.00001 |
 | | | | | |
-
-# Nework 后台接口
-
-+ nework.backstage.user.login 登录
-+ nework.backstage.user.changepwd 修改密码
-+ nework.backstage.message.query 通知查询
-+ nework.backstage.wallet.query 钱包状态查询
-+ nework.backstage.wallet.trade.query 钱包交易明细
-+ nework.backstage.account.query  账户状态查询
-+ nework.backstage.account.amount.manual 修改用户余额，账户状态
-+ nework.backstage.account.trade.query 交易记录查询
-
-## nework.backstage.user.login 登录
-## nework.backstage.user.changepwd 修改密码
-## nework.backstage.message.query 通知查询
-## nework.backstage.wallet.query 钱包状态查询
-## nework.backstage.wallet.trade.query 钱包交易明细
-## nework.backstage.account.query  账户状态查询
-## nework.backstage.account.amount.manual 修改用户余额，账户状态
-## nework.backstage.account.trade.query 交易记录查询
